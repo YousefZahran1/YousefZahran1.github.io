@@ -1,0 +1,31 @@
+# Youssef Ibrahim Zahran
+
+> Portfolio of Youssef Ibrahim Zahran — AI Engineer & Software Developer (Python, NLP, RAG, MLOps) based in Dammam, Saudi Arabia. Open to AI/ML Engineer and Data Scientist roles in Saudi Arabia, the Gulf, Germany (visa-sponsored), and remote.
+
+Youssef Ibrahim Zahran is a Computer Science (Artificial Intelligence) graduate of Multimedia University (MMU), Malaysia, class of April 2026 (CGPA 3.12/4.00). He builds production-grade ML systems end-to-end: bilingual Arabic/English RAG, transformer NLP with full MLOps, computer vision defect detection, and time-series forecasting. He is an open-source contributor with a merged production bug fix in roboflow/supervision. Arabic-native, English-fluent. Also known online as Youssef Ibrahim and by the handle YousefZahran1.
+
+## Portfolio
+
+- [Home](https://yousefzahran1.github.io/): Overview, featured projects, skills, experience, contact.
+- [CV (PDF)](https://yousefzahran1.github.io/cv.pdf): One-page CV.
+
+## Projects
+
+- [Fake News Classifier — End-to-End MLOps](https://github.com/YousefZahran1/real-time-fake-news-detection): Transformer NLP classifier with MLflow tracking, FastAPI serving, PostgreSQL logging, Evidently AI drift monitoring. 0.89 validation accuracy.
+- [Bilingual Arabic/English RAG Assistant](https://github.com/YousefZahran1/bilingual-rag): RAG pipeline with multilingual-e5 embeddings, ChromaDB, LangChain, FastAPI.
+- [Nafsyte — Bilingual Mental Health Chatbot](https://github.com/YousefZahran1/-Nafsyte): Deployed Arabic/English assistant with n8n backend and Supabase.
+- [Industrial Defect Detection](https://github.com/YousefZahran1): EfficientNet-B0 transfer learning with Gradio demo.
+- [More projects](https://github.com/YousefZahran1?tab=repositories): All repositories.
+
+## Open source
+
+- [roboflow/supervision PR #2239](https://github.com/roboflow/supervision/pull/2239): Merged fix for VLM empty-detection paths returning None instead of ndarray.
+
+## Profiles
+
+- [GitHub](https://github.com/YousefZahran1)
+- [LinkedIn](https://www.linkedin.com/in/youssef-zahran-ai)
+
+## Contact
+
+- Email: youssefzahran.y@gmail.com
