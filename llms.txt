@@ -1,31 +1,53 @@
-# Youssef Ibrahim Zahran
+# Youssef Ibrahim — AI Engineer & Software Developer
 
-> Portfolio of Youssef Ibrahim Zahran — AI Engineer & Software Developer (Python, NLP, RAG, MLOps) based in Dammam, Saudi Arabia. Open to AI/ML Engineer and Data Scientist roles in Saudi Arabia, the Gulf, Germany (visa-sponsored), and remote.
+> Portfolio site for Youssef Ibrahim, an AI Engineer and Software Developer open to roles in Germany (Berlin, Munich, Hamburg) and globally remote. Expertise in Python, NLP, RAG, MLOps, FastAPI, and backend development. Visa sponsorship welcome.
 
-Youssef Ibrahim Zahran is a Computer Science (Artificial Intelligence) graduate of Multimedia University (MMU), Malaysia, class of April 2026 (CGPA 3.12/4.00). He builds production-grade ML systems end-to-end: bilingual Arabic/English RAG, transformer NLP with full MLOps, computer vision defect detection, and time-series forecasting. He is an open-source contributor with a merged production bug fix in roboflow/supervision. Arabic-native, English-fluent. Also known online as Youssef Ibrahim and by the handle YousefZahran1.
+Youssef Ibrahim is a Computer Science (AI) graduate from Multimedia University, Malaysia (CGPA 3.12/4.00, graduated April 2026). He builds end-to-end ML systems — from data pipelines and model training to API deployment and drift monitoring. He is currently based in Dammam, Saudi Arabia, and available for relocation to Germany or remote work globally.
+
+His work covers the full AI/ML engineering stack: NLP and RAG pipelines, MLOps with experiment tracking and drift detection, computer vision with transfer learning, and backend APIs in FastAPI. He has an open-source contribution merged into the roboflow/supervision library (PR #2239).
+
+He is targeting AI Engineer, Software Engineer, Backend Developer, Machine Learning Engineer, and Data Scientist roles, primarily in Germany and globally remote.
 
 ## Portfolio
 
-- [Home](https://yousefzahran1.github.io/): Overview, featured projects, skills, experience, contact.
-- [CV (PDF)](https://yousefzahran1.github.io/cv.pdf): One-page CV.
+- [Portfolio](https://yousefzahran1.github.io/): Main portfolio site with projects, skills, experience, and contact.
 
 ## Projects
 
-- [Fake News Classifier — End-to-End MLOps](https://github.com/YousefZahran1/real-time-fake-news-detection): Transformer NLP classifier with MLflow tracking, FastAPI serving, PostgreSQL logging, Evidently AI drift monitoring. 0.89 validation accuracy.
-- [Bilingual Arabic/English RAG Assistant](https://github.com/YousefZahran1/bilingual-rag): RAG pipeline with multilingual-e5 embeddings, ChromaDB, LangChain, FastAPI.
-- [Nafsyte — Bilingual Mental Health Chatbot](https://github.com/YousefZahran1/-Nafsyte): Deployed Arabic/English assistant with n8n backend and Supabase.
-- [Industrial Defect Detection](https://github.com/YousefZahran1): EfficientNet-B0 transfer learning with Gradio demo.
-- [More projects](https://github.com/YousefZahran1?tab=repositories): All repositories.
+- [Nafsyte — Bilingual Mental Health Chatbot](https://github.com/YousefZahran1/-Nafsyte): Live deployed bilingual AI chatbot for mental health support in Arabic and English. Streamlit frontend, n8n webhook backend, Supabase database. Automatic RTL/LTR text direction detection.
+- [Fake News Classifier — End-to-End MLOps](https://github.com/YousefZahran1/fake-news-mlops): Transformer NLP classifier (0.89 validation accuracy), MLflow experiment tracking, FastAPI inference endpoint, PostgreSQL prediction logging, Evidently AI drift monitoring.
+- [Bilingual Arabic/English RAG Assistant](https://github.com/YousefZahran1/bilingual-rag): Retrieval-Augmented Generation pipeline supporting Arabic and English. multilingual-e5 embeddings, ChromaDB vector store, FastAPI backend, Streamlit demo UI. Includes a real evaluation harness.
+- [UberEats Pricing & Restaurant Classification](https://github.com/YousefZahran1/UberEats-Pricing-Restaurant-Classification-Models): Two ML pipelines on the UberEats USA dataset. Menu price regression + 20-category restaurant text classification. Best model: Logistic Regression (0.81 test accuracy, 0.80 F1, 15k+ records).
+- [Saudi Electricity Demand Forecasting](https://github.com/YousefZahran1): Time-series forecasting with Prophet and LSTM. MLflow tracking, live Streamlit dashboard.
+- [Industrial Defect Detection](https://github.com/YousefZahran1): EfficientNet-B0 transfer learning for casting defect detection. Gradio inference demo.
+- [Arabic NLP Fine-Tuning Pipeline](https://github.com/YousefZahran1): Reproducible HuggingFace Transformers fine-tuning pipeline for Arabic language models.
+- [MENA Content Recommender](https://github.com/YousefZahran1): Hybrid SVD + TF-IDF content recommender served via FastAPI, region-aware for MENA audiences.
 
-## Open source
+## Open Source
 
-- [roboflow/supervision PR #2239](https://github.com/roboflow/supervision/pull/2239): Merged fix for VLM empty-detection paths returning None instead of ndarray.
+- [roboflow/supervision PR #2239](https://github.com/roboflow/supervision/pull/2239): Merged contribution. Fixed VLM empty detection returning None instead of ndarray across from_paligemma and from_google_gemini_2_0. 3 files changed, 88 tests passing.
 
-## Profiles
+## Skills & Stack
 
+Languages: Python, SQL. ML: PyTorch, Scikit-learn, HuggingFace Transformers, LangChain. MLOps: MLflow, Evidently AI, Docker, GitHub Actions. APIs: FastAPI. Databases: PostgreSQL, ChromaDB, MySQL. Domains: NLP, RAG, Computer Vision, Time Series, Recommendation Systems, Arabic NLP.
+
+## Experience
+
+IT Intern at Zamil Group (Jul–Oct 2025, Dammam, Saudi Arabia): queried and analyzed production data across SQL Server, Oracle, and MySQL at one of Saudi Arabia's largest industrial conglomerates.
+
+## Education
+
+Bachelor of Computer Science (Honours) — Artificial Intelligence. Multimedia University, Malaysia. Graduated April 2026. CGPA 3.12/4.00.
+
+## Contact & Profiles
+
+- [Portfolio](https://yousefzahran1.github.io/)
 - [GitHub](https://github.com/YousefZahran1)
 - [LinkedIn](https://www.linkedin.com/in/youssef-zahran-ai)
-
-## Contact
-
 - Email: youssefzahran.y@gmail.com
+
+## Target Roles & Locations
+
+AI Engineer Berlin, Software Engineer Munich, Backend Developer Hamburg, Python Developer Germany, Machine Learning Engineer Deutschland, Data Scientist Germany, NLP Engineer Germany, MLOps Engineer Germany, Full Stack Developer Berlin, API Developer Germany.
+
+Available for: full-time employment, visa sponsorship (Germany Blue Card eligible). Remote or on-site in Germany.
